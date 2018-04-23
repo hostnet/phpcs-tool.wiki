@@ -1,5 +1,13 @@
-Currently the Hostnet PHPCS standard contains a total of 127 sniffs,
-of which 111 are imported. These are listed below.
+Currently the Hostnet PHPCS standard contains a total of 127 sniffs, of which 111 are imported.
+
+Table of Contents
+-----------------
+- [Generic (37 sniffs)](#generic-37-sniffs)
+- [PEAR (3 sniffs)](#pear-3-sniffs)
+- [PSR1 (3 sniffs)](#psr1-3-sniffs)
+- [PSR2 (12 sniffs)](#psr2-12-sniffs)
+- [SlevomatCodingStandard (22 sniffs)](#slevomatcodingstandard-22-sniffs)
+- [Squiz (34 sniffs)](#squiz-34-sniffs)
 
 Generic (37 sniffs)
 -------------------
