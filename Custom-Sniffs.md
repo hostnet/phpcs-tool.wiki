@@ -23,7 +23,7 @@ Abstract class must be prefixed with Abstract
 - Related class: [`Hostnet\Sniffs\Classes\AbstractClassMustBePrefixedWithAbstractSniff`](/src/Hostnet/Sniffs/Classes/AbstractClassMustBePrefixedWithAbstractSniff.php)
 - Name of the sniff: `Hostnet.Classes.AbstractClassMustBePrefixedWithAbstract`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 abstract class MyClass
@@ -32,7 +32,7 @@ abstract class MyClass
 }
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 abstract class AbstractMyClass
@@ -46,7 +46,7 @@ Class and Namespace must be in PascalCase
 - Related class: [`Hostnet\Sniffs\Classes\ClassAndNamespaceMustBeInPascalCaseSniff`](/src/Hostnet/Sniffs/Classes/ClassAndNamespaceMustBeInPascalCaseSniff.php)
 - Name of the sniff: `Hostnet.Classes.ClassAndNamespaceMustBeInPascalCase`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 namespace This\IS\a\BAD\namespaceE;
@@ -56,7 +56,7 @@ class MyClassIs09LookingFaULty
 }
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 namespace This\Is\A\Good\NameSpaceE;
@@ -71,7 +71,7 @@ Interface must be postfixed with Interface
 - Related class: [`Hostnet\Sniffs\Classes\InterfaceMustBePostfixedWithInterfaceSniff`](/src/Hostnet/Sniffs/Classes/InterfaceMustBePostfixedWithInterfaceSniff.php)
 - Name of the sniff: `Hostnet.Classes.InterfaceMustBePostfixedWithInterface`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 interface MyClass
@@ -79,7 +79,7 @@ interface MyClass
 }
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 interface MyClassInterface
@@ -92,7 +92,7 @@ No vertical whitespace between use statements
 - Related class: [`Hostnet\Sniffs\Classes\NoVerticalWhitespaceBetweenUseStatementsSniff`](/src/Hostnet/Sniffs/Classes/NoVerticalWhitespaceBetweenUseStatementsSniff.php)
 - Name of the sniff: `Hostnet.Classes.NoVerticalWhitespaceBetweenUseStatements`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 use SomeSpace; // comment
@@ -101,7 +101,7 @@ use MoreSpace;
 use  LostIn\Space;
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 use SomeSpace; // comment
@@ -114,13 +114,13 @@ Only one use statement per line
 - Related class: [`Hostnet\Sniffs\Classes\OnlyOneUseStatementPerLineSniff`](/src/Hostnet/Sniffs/Classes/OnlyOneUseStatementPerLineSniff.php)
 - Name of the sniff: `Hostnet.Classes.OnlyOneUseStatementPerLine`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 use SomeOtherSpace as Hello, ThisShouldNotBeHere;
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 use SomeOtherSpace as Hello;
@@ -131,7 +131,7 @@ Protected properties are not allowed
 - Related class: [`Hostnet\Sniffs\Classes\ProtectedPropertiesAreNotAllowedSniff`](/src/Hostnet/Sniffs/Classes/ProtectedPropertiesAreNotAllowedSniff.php)
 - Name of the sniff: `Hostnet.Classes.ProtectedPropertiesAreNotAllowed`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
     private $bar;
@@ -141,7 +141,7 @@ Incorrect example :x::
     public $public_variable;
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
     private $bar;
@@ -154,7 +154,7 @@ Trait must be postfixed with Trait
 - Related class: [`Hostnet\Sniffs\Classes\TraitMustBePostfixedWithTraitSniff`](/src/Hostnet/Sniffs/Classes/TraitMustBePostfixedWithTraitSniff.php)
 - Name of the sniff: `Hostnet.Classes.TraitMustBePostfixedWithTrait`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 trait MyClass
@@ -162,7 +162,7 @@ trait MyClass
 }
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 trait MyClassTrait
@@ -175,7 +175,7 @@ Use statements alphabetically ordered
 - Related class: [`Hostnet\Sniffs\Classes\UseStatementsAlphabeticallyOrderedSniff`](/src/Hostnet/Sniffs/Classes/UseStatementsAlphabeticallyOrderedSniff.php)
 - Name of the sniff: `Hostnet.Classes.UseStatementsAlphabeticallyOrdered`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 use A;
@@ -183,7 +183,7 @@ use C;
 use B;
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 use A;
@@ -196,13 +196,13 @@ Variable and property must be in snake case
 - Related class: [`Hostnet\Sniffs\Classes\VariableAndPropertyMustBeInSnakeCaseSniff`](/src/Hostnet/Sniffs/Classes/VariableAndPropertyMustBeInSnakeCaseSniff.php)
 - Name of the sniff: `Hostnet.Classes.VariableAndPropertyMustBeInSnakeCase`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 private $badProperty;
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 private $good_property;
@@ -213,7 +213,7 @@ private $good_property;
 - Related class: [`Hostnet\Sniffs\Commenting\AtCoversFullyQualifiedNameSniff`](/src/Hostnet/Sniffs/Commenting/AtCoversFullyQualifiedNameSniff.php)
 - Name of the sniff: `Hostnet.Commenting.AtCoversFullyQualifiedName`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 /**
@@ -221,7 +221,7 @@ Incorrect example :x::
  */
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 /**
@@ -238,7 +238,7 @@ File comment copyright
     - `copyright_holder`: The legal holder of the copyright.
     - `copyright_tag`: The 'name' of the tag to search for. [phpDocumenter](https://www.phpdoc.org/) uses @copyright.
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 <?php
@@ -250,7 +250,7 @@ class abc {
 }
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 /**
@@ -270,7 +270,7 @@ Declares strict
 - Related class: [`Hostnet\Sniffs\Declares\StrictSniff`](/src/Hostnet/Sniffs/Declares/StrictSniff.php)
 - Name of the sniff: `Hostnet.Declares.Strict`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 <?php
@@ -278,7 +278,7 @@ Incorrect example :x::
 ?>
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 <?php
@@ -293,7 +293,7 @@ Return type declaration
     - `closing_parenthesis_colon_spacing`: spacing between the function's closing parenthesis and colon.
     - `colon_return_type_spacing`: spacing between the colon and the return type.
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
     public function this() : string
@@ -302,7 +302,7 @@ Incorrect example :x::
     }
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
     public function this(): string
@@ -316,7 +316,7 @@ Method name starts with 'getis'
 - Related class: [`Hostnet\Sniffs\NamingConventions\MethodNameStartsWithGetIsSniff`](/src/Hostnet/Sniffs/NamingConventions/MethodNameStartsWithGetIsSniff.php)
 - Name of the sniff: `Hostnet.NamingConventions.MethodNameStartsWithGetIs`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
   protected function getIsStuff()
@@ -324,7 +324,7 @@ Incorrect example :x::
   }
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
   protected function isStuff()
@@ -338,13 +338,13 @@ This test was added during the transition between PHPUnit 6 and 7 to ensure that
 - Related class: [`Hostnet\Sniffs\PhpUnit\NamespaceSniff`](/src/Hostnet/Sniffs/PhpUnit/NamespaceSniff.php)
 - Name of the sniff: `Hostnet.PhpUnit.Namespace`
 
-Incorrect example :x::
+**Incorrect example :x:**
 
 ```php
 class NamespaceTest extends PHPUnit_Framework_TestCase
 ```
 
-Correct example :+1::
+**Correct example :+1:**
 
 ```php
 class NamespaceTest extends TestCase
