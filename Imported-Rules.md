@@ -6,7 +6,7 @@ Table of Contents
 - [PEAR (3 sniffs)](#pear-3-sniffs)
 - [PSR1 (3 sniffs)](#psr1-3-sniffs)
 - [PSR2 (12 sniffs)](#psr2-12-sniffs)
-- [SlevomatCodingStandard (22 sniffs)](#slevomatcodingstandard-22-sniffs)
+- [SlevomatCodingStandard (20 sniffs)](#slevomatcodingstandard-20-sniffs)
 - [Squiz (34 sniffs)](#squiz-34-sniffs)
 
 Generic (37 sniffs)
@@ -76,7 +76,7 @@ PSR2 (12 sniffs)
 * PSR2.Namespaces.NamespaceDeclaration
 * PSR2.Namespaces.UseDeclaration
 
-SlevomatCodingStandard (22 sniffs)
+SlevomatCodingStandard (20 sniffs)
 ----------------------------------
 * [SlevomatCodingStandard.Arrays.TrailingArrayComma](https://github.com/slevomat/coding-standard#slevomatcodingstandardarraystrailingarraycomma-)
 * [SlevomatCodingStandard.Commenting.DocCommentSpacing](https://github.com/slevomat/coding-standard#slevomatcodingstandardcommentingdoccommentspacing-)
