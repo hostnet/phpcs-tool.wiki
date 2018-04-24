@@ -79,9 +79,6 @@ PSR2 (12 sniffs)
 SlevomatCodingStandard (22 sniffs)
 ----------------------------------
 * [SlevomatCodingStandard.Arrays.TrailingArrayComma](https://github.com/slevomat/coding-standard#slevomatcodingstandardarraystrailingarraycomma-)
-* [SlevomatCodingStandard.Classes.UnusedPrivateElements](https://github.com/slevomat/coding-standard#slevomatcodingstandardclassesunusedprivateelements-)
-    * Excluding `SlevomatCodingStandard.Classes.UnusedPrivateElements.WriteOnlyProperty`
-    * Excluding `SlevomatCodingStandard.Classes.UnusedPrivateElements.UnusedProperty`
 * [SlevomatCodingStandard.Commenting.DocCommentSpacing](https://github.com/slevomat/coding-standard#slevomatcodingstandardcommentingdoccommentspacing-)
     * Excluding `SlevomatCodingStandard.Commenting.DocCommentSpacing.IncorrectLinesCountBetweenDescriptionAndAnnotations`
     * Excluding `SlevomatCodingStandard.Commenting.DocCommentSpacing.IncorrectLinesCountBetweenDifferentAnnotationsTypes`
@@ -96,7 +93,6 @@ SlevomatCodingStandard (22 sniffs)
 * [SlevomatCodingStandard.ControlStructures.NewWithParentheses](https://github.com/slevomat/coding-standard#slevomatcodingstandardcontrolstructuresnewwithparentheses-)
 * [SlevomatCodingStandard.ControlStructures.RequireNullCoalesceOperator](https://github.com/slevomat/coding-standard#slevomatcodingstandardcontrolstructuresrequirenullcoalesceoperator-)
 * [SlevomatCodingStandard.Exceptions.DeadCatch](https://github.com/slevomat/coding-standard#slevomatcodingstandardexceptionsdeadcatch)
-* [SlevomatCodingStandard.Exceptions.ReferenceThrowableOnly](https://github.com/slevomat/coding-standard#slevomatcodingstandardexceptionsreferencethrowableonly-)
 * [SlevomatCodingStandard.Namespaces.AlphabeticallySortedUses](https://github.com/slevomat/coding-standard#slevomatcodingstandardnamespacesalphabeticallysorteduses-)
 * [SlevomatCodingStandard.Namespaces.DisallowGroupUse](https://github.com/slevomat/coding-standard#slevomatcodingstandardnamespacesdisallowgroupuse)
 * [SlevomatCodingStandard.Namespaces.UseDoesNotStartWithBackslash](https://github.com/slevomat/coding-standard#slevomatcodingstandardnamespacesusedoesnotstartwithbackslash-)
