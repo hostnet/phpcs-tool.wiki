@@ -1,5 +1,3 @@
-Currently the Hostnet PHPCS standard contains a total of 127 sniffs, of which 16 are custom made ones.
-
 Table of Contents
 -----------------
 - [Abstract class must be prefixed with Abstract](#abstract-class-must-be-prefixed-with-abstract)
@@ -278,7 +276,7 @@ File comment copyright
 ----------------------
 - Related class: [`Hostnet\Sniffs\Commenting\FileCommentCopyrightSniff`](/src/Hostnet/Sniffs/Commenting/FileCommentCopyrightSniff.php)
 - Name of the sniff: `Hostnet.Commenting.FileCommentCopyright`
-- parameters:
+- Parameters:
     - `years`: Which years should be noted for the copyright, if not configured the _years is 'calculated'
     - `copyright_holder`: The legal holder of the copyright.
     - `copyright_tag`: The 'name' of the tag to search for. [phpDocumenter](https://www.phpdoc.org/) uses @copyright.
