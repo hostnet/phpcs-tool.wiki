@@ -12,6 +12,7 @@ Table of Contents
 - [Use statements alphabetically ordered](#use-statements-alphabetically-ordered)
 - [Variable and property must be in snake case](#variable-and-property-must-be-in-snake-case)
 - [@covers fully qualified name](#covers-fully-qualified-name)
+- [@covers counter part](#covers-counter-part)
 - [File comment copyright](#file-comment-copyright)
 - [Declares strict](#declares-strict)
 - [Return type declaration](#return-type-declaration)
@@ -227,6 +228,50 @@ private $good_property;
 /**
  * @covers \Hostnet\Test\TestUnit\Good
  */
+```
+
+@covers counter part
+----------------------------
+- Related class: [`Hostnet\Sniffs\Commenting\AtCoversCounterPartSniff`](/src/Hostnet/Sniffs/Commenting/AtCoversCounterPartSniff.php)
+- Name of the sniff: `Hostnet.Commenting.AtCoversCounterPart`
+
+**Incorrect example :x:**
+
+```php
+namespace Foo;
+
+class Bar
+{
+}
+```
+
+```php
+namespace Foo;
+
+class BarTest
+{
+}
+```
+
+**Correct example :+1:**
+
+```php
+namespace Foo;
+
+class Bar
+{
+}
+```
+
+```php
+namespace Foo;
+
+/**
+ * @covers \Foo\Bar
+ */
+class BarTest
+{
+}
 ```
 
 File comment copyright
