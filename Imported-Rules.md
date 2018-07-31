@@ -5,7 +5,7 @@ Table of Contents
 - [PSR1 (3 sniffs)](#psr1-3-sniffs)
 - [PSR2 (12 sniffs)](#psr2-12-sniffs)
 - [SlevomatCodingStandard (20 sniffs)](#slevomatcodingstandard-20-sniffs)
-- [Squiz (34 sniffs)](#squiz-34-sniffs)
+- [Squiz (35 sniffs)](#squiz-35-sniffs)
 
 Generic (37 sniffs)
 -------------------
@@ -101,7 +101,7 @@ SlevomatCodingStandard (20 sniffs)
 * [SlevomatCodingStandard.TypeHints.ReturnTypeHintSpacing](https://github.com/slevomat/coding-standard#slevomatcodingstandardtypehintsreturntypehintspacing-)
 * [SlevomatCodingStandard.Types.EmptyLinesAroundTypeBraces](https://github.com/slevomat/coding-standard#slevomatcodingstandardtypesemptylinesaroundtypebraces-)
 
-Squiz (34 sniffs)
+Squiz (35 sniffs)
 -----------------
 * Squiz.Arrays.ArrayBracketSpacing
 * Squiz.Arrays.ArrayDeclaration
@@ -149,3 +149,4 @@ Squiz (34 sniffs)
 * Squiz.WhiteSpace.ScopeClosingBrace
 * Squiz.WhiteSpace.ScopeKeywordSpacing
 * Squiz.WhiteSpace.SuperfluousWhitespace
+* Squiz.WhiteSpace.OperatorSpacing
