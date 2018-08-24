@@ -4,7 +4,7 @@ Table of Contents
 - [PEAR (3 sniffs)](#pear-3-sniffs)
 - [PSR1 (3 sniffs)](#psr1-3-sniffs)
 - [PSR2 (12 sniffs)](#psr2-12-sniffs)
-- [SlevomatCodingStandard (20 sniffs)](#slevomatcodingstandard-20-sniffs)
+- [SlevomatCodingStandard (19 sniffs)](#slevomatcodingstandard-19-sniffs)
 - [Squiz (35 sniffs)](#squiz-35-sniffs)
 
 Generic (37 sniffs)
@@ -74,7 +74,7 @@ PSR2 (12 sniffs)
 * PSR2.Namespaces.NamespaceDeclaration
 * PSR2.Namespaces.UseDeclaration
 
-SlevomatCodingStandard (20 sniffs)
+SlevomatCodingStandard (19 sniffs)
 ----------------------------------
 * [SlevomatCodingStandard.Arrays.TrailingArrayComma](https://github.com/slevomat/coding-standard#slevomatcodingstandardarraystrailingarraycomma-)
 * [SlevomatCodingStandard.Commenting.DocCommentSpacing](https://github.com/slevomat/coding-standard#slevomatcodingstandardcommentingdoccommentspacing-)
@@ -86,7 +86,6 @@ SlevomatCodingStandard (20 sniffs)
 * [SlevomatCodingStandard.Commenting.ForbiddenComments](https://github.com/slevomat/coding-standard#slevomatcodingstandardcommentingforbiddencomments-)
     * The following patterns are not allowed: `~^Created by \S+\.\z~i` and `~^\S+ [gs]etter\.\z~i`
 * [SlevomatCodingStandard.Commenting.InlineDocCommentDeclaration](https://github.com/slevomat/coding-standard#slevomatcodingstandardcommentinginlinedoccommentdeclaration-)
-* [SlevomatCodingStandard.ControlStructures.EarlyExit](https://github.com/slevomat/coding-standard#slevomatcodingstandardcontrolstructuresearlyexit-)
 * [SlevomatCodingStandard.ControlStructures.LanguageConstructWithParentheses](https://github.com/slevomat/coding-standard#slevomatcodingstandardcontrolstructureslanguageconstructwithparentheses-)
 * [SlevomatCodingStandard.ControlStructures.NewWithParentheses](https://github.com/slevomat/coding-standard#slevomatcodingstandardcontrolstructuresnewwithparentheses-)
 * [SlevomatCodingStandard.ControlStructures.RequireNullCoalesceOperator](https://github.com/slevomat/coding-standard#slevomatcodingstandardcontrolstructuresrequirenullcoalesceoperator-)
