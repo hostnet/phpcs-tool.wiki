@@ -4,7 +4,7 @@ Table of Contents
 - [PEAR (3 sniffs)](#pear-3-sniffs)
 - [PSR1 (3 sniffs)](#psr1-3-sniffs)
 - [PSR2 (12 sniffs)](#psr2-12-sniffs)
-- [SlevomatCodingStandard (19 sniffs)](#slevomatcodingstandard-19-sniffs)
+- [SlevomatCodingStandard (20 sniffs)](#slevomatcodingstandard-20-sniffs)
 - [Squiz (35 sniffs)](#squiz-35-sniffs)
 
 Generic (37 sniffs)
@@ -74,7 +74,7 @@ PSR2 (12 sniffs)
 * PSR2.Namespaces.NamespaceDeclaration
 * PSR2.Namespaces.UseDeclaration
 
-SlevomatCodingStandard (19 sniffs)
+SlevomatCodingStandard (20 sniffs)
 ----------------------------------
 * [SlevomatCodingStandard.Arrays.TrailingArrayComma](https://github.com/slevomat/coding-standard#slevomatcodingstandardarraystrailingarraycomma-)
 * [SlevomatCodingStandard.Commenting.DocCommentSpacing](https://github.com/slevomat/coding-standard#slevomatcodingstandardcommentingdoccommentspacing-)
@@ -99,6 +99,7 @@ SlevomatCodingStandard (19 sniffs)
 * [SlevomatCodingStandard.TypeHints.LongTypeHints](https://github.com/slevomat/coding-standard#slevomatcodingstandardtypehintslongtypehints-)
 * [SlevomatCodingStandard.TypeHints.ReturnTypeHintSpacing](https://github.com/slevomat/coding-standard#slevomatcodingstandardtypehintsreturntypehintspacing-)
 * [SlevomatCodingStandard.Types.EmptyLinesAroundTypeBraces](https://github.com/slevomat/coding-standard#slevomatcodingstandardtypesemptylinesaroundtypebraces-)
+* [SlevomatCodingStandard.Classes.ClassConstantVisibility](https://github.com/slevomat/coding-standard/#slevomatcodingstandardclassesclassconstantvisibility-)
 
 Squiz (35 sniffs)
 -----------------
